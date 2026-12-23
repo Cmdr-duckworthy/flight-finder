@@ -9,7 +9,7 @@ export default function Privacy() {
       <h2>Who we are</h2>
       <p>
         Flight Finder is a free, non-commercial flight price comparison site run by an individual. Contact us by
-        opening an issue at <a href="https://github.com/S1xinch/flight-finder/issues">github.com/S1xinch/flight-finder</a>.
+        opening an issue at <a href="https://github.com/Cmdr-duckworthy/flight-finder/issues">github.com/Cmdr-duckworthy/flight-finder</a>.
       </p>
 
       <h2>What we collect and why</h2>

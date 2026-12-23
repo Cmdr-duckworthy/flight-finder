@@ -69,7 +69,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           <Link href="/accounts">How accounts work</Link>
           <Link href="/privacy">Privacy Policy</Link>
           <Link href="/terms">Terms and Conditions</Link>
-          <a href="https://github.com/S1xinch/flight-finder">Source code</a>
+          <a href="https://github.com/Cmdr-duckworthy/flight-finder">Source code</a>
         </footer>
         <TabBar signedIn={!!uid} />
       </body>

@@ -33,7 +33,7 @@ export default function Accounts() {
       <p>
         Early-access note: emails currently go out from a shared test address, so verification and alert emails may not
         reach everyone yet. If yours does not arrive, tell us on{" "}
-        <a href="https://github.com/S1xinch/flight-finder/issues">GitHub</a>.
+        <a href="https://github.com/Cmdr-duckworthy/flight-finder/issues">GitHub</a>.
       </p>
 
       <h2>Signing in and staying safe</h2>
